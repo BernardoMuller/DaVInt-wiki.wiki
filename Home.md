@@ -76,12 +76,12 @@ Bibliotecas:
 
 python
 Copiar código
-live_chat_id, live_start_time = get_live_details()
-> if live_chat_id:
-> >  chat_messages = get_chat_messages(live_chat_id, live_start_time)
-> >> for message in chat_messages:
-> > >print(f"[{message['time_elapsed']}] {message['author']}: {message['message']}")
-else:
+> live_chat_id, live_start_time = get_live_details()
+> > if live_chat_id:
+> > >  chat_messages = get_chat_messages(live_chat_id, live_start_time)
+> > >> for message in chat_messages:
+> > > >print(f"[{message['time_elapsed']}] {message['author']}: {message['message']}")
+> else:
 > > >print("ID do chat ao vivo não encontrado ou a transmissão ao vivo não começou.")
 ### Possíveis Extensões
 * Armazenamento de Dados: Modificar o script para salvar os dados do chat em um banco de dados ou arquivo para análise futura.
