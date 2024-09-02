@@ -17,7 +17,7 @@ Bibliotecas:
 * pytz: Para gerenciamento de fuso horário.
 * json: Para manipulação de dados JSON.
 * time: Para funções relacionadas ao tempo.
-* Instale as bibliotecas necessárias usando:
+### Instale as bibliotecas necessárias usando:
 *  bash
 *  Copiar código
 *  pip install requests python-dateutil pytz
