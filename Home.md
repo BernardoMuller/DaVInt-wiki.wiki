@@ -2,10 +2,10 @@
 
 O script main.py foi desenvolvido para interagir com a API do YouTube e obter e processar mensagens de chat ao vivo de uma transmissão ao vivo do YouTube. O script busca o ID do chat ao vivo, recupera as mensagens e calcula o tempo decorrido desde o início da transmissão para cada mensagem usando o horário do sistema.
 
-Casos de Uso
-Monitoramento da atividade de chat ao vivo durante uma transmissão no YouTube.
-Análise de dados do chat ao vivo para identificar padrões ou obter insights.
-Exportação de dados do chat ao vivo para arquivamento ou análise posterior.
+### Casos de Uso
+* Monitoramento da atividade de chat ao vivo durante uma transmissão no YouTube.
+* Análise de dados do chat ao vivo para identificar padrões ou obter insights.
+* Exportação de dados do chat ao vivo para arquivamento ou análise posterior.
 
 # 2. Configuração
 
