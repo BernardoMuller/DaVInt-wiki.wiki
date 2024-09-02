@@ -82,7 +82,7 @@ Copiar código
 > > >> for message in chat_messages:
 > > > >print(f"[{message['time_elapsed']}] {message['author']}: {message['message']}")
 
-> else:
+>>  else:
 > > >print("ID do chat ao vivo não encontrado ou a transmissão ao vivo não começou.")
 ### Possíveis Extensões
 * Armazenamento de Dados: Modificar o script para salvar os dados do chat em um banco de dados ou arquivo para análise futura.
