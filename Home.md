@@ -9,7 +9,7 @@ O script main.py foi desenvolvido para interagir com a API do YouTube e obter e 
 
 # 2. Configuração
 
-Requisitos
+### Requisitos
 * Python 3.x: O script foi escrito em Python, portanto, é necessário ter o Python instalado.
 Bibliotecas:
 * requests: Para fazer requisições HTTP à API do YouTube.
