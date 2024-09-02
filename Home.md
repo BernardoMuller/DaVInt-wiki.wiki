@@ -18,20 +18,18 @@ Bibliotecas:
 * json: Para manipulação de dados JSON.
 * time: Para funções relacionadas ao tempo.
 ### Instale as bibliotecas necessárias usando:
-*  bash
-*  Copiar código
-*  pip install requests python-dateutil pytz
-*  Configuração
-*  Chave da API (API Key): Obtenha uma chave da API de Dados do YouTube no Google Developer Console. Substitua o placeholder no script pela sua chave da API:
-* python
-*  Copiar código
-* API_KEY = 'SUA_API_KEY_AQUI'
-*  ID do Vídeo: Substitua o placeholder pelo ID do vídeo do YouTube da transmissão ao vivo que você deseja monitorar:
-*  python
-*  Copiar código
-*  VIDEO_ID = 'SEU_VIDEO_ID_AQUI'
-*  Tempo de Espera
-* *WAIT_TIME: O script faz uma pausa de alguns segundos entre as requisições à API para evitar exceder o limite de taxa da API. O padrão é definido como 20 segundos, mas pode ser ajustado conforme necessário.
+  
+pip install requests python-dateutil pytz\
+###   Configuração:
+  Chave da API (API Key): Obtenha a API_KEY de Dados do YouTube no Google Developer Console. (Substitua o placeholder no script pela sua chave da API)\
+  
+ API_KEY = 'SUA_API_KEY_AQUI'\
+  *ID do Vídeo: Substitua o placeholder pelo ID do vídeo do YouTube da transmissão ao vivo que você deseja monitorar:\
+  
+
+ VIDEO_ID = 'SEU_VIDEO_ID_AQUI'
+ Tempo de Espera
+WAIT_TIME: O script faz uma pausa de alguns segundos entre as requisições à API para evitar exceder o limite de taxa da API. O padrão é definido como 20 segundos, mas pode ser ajustado conforme necessário.
 
 # 3. Funções
 
@@ -42,8 +40,8 @@ Bibliotecas:
 * activeLiveChatId: O ID do chat ao vivo ativo.
 * actualStartTime: A hora de início da transmissão ao vivo em UTC.
 * Uso:
-> python
-> Copiar código
+
+
 > live_chat_id, live_start_time = get_live_details()
 > get_chat_messages(live_chat_id, live_start_time_utc)
 * Propósito: Obtém mensagens do chat ao vivo e calcula o tempo decorrido desde o início da transmissão para cada mensagem.
@@ -56,8 +54,8 @@ Bibliotecas:
 * author: Autor da mensagem.
 * message: Conteúdo da mensagem.
 > Uso:
-> python
-> Copiar código
+
+
 > chat_messages = get_chat_messages(live_chat_id, live_start_time)
 
 # 4. Uso
@@ -65,17 +63,12 @@ Bibliotecas:
 * Executando o Script
 * Configure o API_KEY e VIDEO_ID com suas próprias credenciais.
 * Execute o script:
-> bash
-> Copiar código
 > python main.py
 > O script irá recuperar mensagens do chat ao vivo e exibi-las com o tempo decorrido desde o início da transmissão.
 > Interpretando os Resultados
 > Cada mensagem é exibida com o tempo decorrido desde o início da transmissão, permitindo a análise da atividade do chat em tempo real.
 
 # 5. Exemplos de Uso
-
-python
-Copiar código
 
 ***
 
