@@ -18,20 +18,20 @@ Bibliotecas:
 * json: Para manipulação de dados JSON.
 * time: Para funções relacionadas ao tempo.
 * Instale as bibliotecas necessárias usando:
-> bash
-> Copiar código
-> pip install requests python-dateutil pytz
-> Configuração
-> Chave da API (API Key): Obtenha uma chave da API de Dados do YouTube no Google Developer Console. Substitua o placeholder no script pela sua chave da API:
-> python
-> Copiar código
-> API_KEY = 'SUA_API_KEY_AQUI'
-> ID do Vídeo: Substitua o placeholder pelo ID do vídeo do YouTube da transmissão ao vivo que você deseja monitorar:
-> python
-> Copiar código
-> VIDEO_ID = 'SEU_VIDEO_ID_AQUI'
-> Tempo de Espera
-* WAIT_TIME: O script faz uma pausa de alguns segundos entre as requisições à API para evitar exceder o limite de taxa da API. O padrão é definido como 20 segundos, mas pode ser ajustado conforme necessário.
+*  bash
+*  Copiar código
+*  pip install requests python-dateutil pytz
+*  Configuração
+*  Chave da API (API Key): Obtenha uma chave da API de Dados do YouTube no Google Developer Console. Substitua o placeholder no script pela sua chave da API:
+* python
+*  Copiar código
+* API_KEY = 'SUA_API_KEY_AQUI'
+*  ID do Vídeo: Substitua o placeholder pelo ID do vídeo do YouTube da transmissão ao vivo que você deseja monitorar:
+*  python
+*  Copiar código
+*  VIDEO_ID = 'SEU_VIDEO_ID_AQUI'
+*  Tempo de Espera
+* *WAIT_TIME: O script faz uma pausa de alguns segundos entre as requisições à API para evitar exceder o limite de taxa da API. O padrão é definido como 20 segundos, mas pode ser ajustado conforme necessário.
 
 # 3. Funções
 
