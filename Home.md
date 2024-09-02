@@ -72,9 +72,7 @@ Bibliotecas:
 > Interpretando os Resultados
 > Cada mensagem é exibida com o tempo decorrido desde o início da transmissão, permitindo a análise da atividade do chat em tempo real.
 
-# 5. Exemplos
-
-Exemplo de Uso
+# 5. Exemplos de Uso
 
 python
 Copiar código
