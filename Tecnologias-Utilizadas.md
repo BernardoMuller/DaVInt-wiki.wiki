@@ -17,9 +17,7 @@ A biblioteca Requests é uma biblioteca Python popular para fazer requisições 
 Instalação
 * Se não estiver instalada, você pode adicionar ao seu ambiente usando:
 
-* bash
-* Copiar código
-* pip install requests
+>  pip install requests
 
 # 3. Biblioteca Dateutil
 
@@ -31,9 +29,7 @@ Uso no Script
 ### Instalação
 * Você pode instalar esta biblioteca usando:
 
-* bash
-* Copiar código
-* pip install python-dateutil
+>  pip install python-dateutil
 
 # 4. Biblioteca Pytz
 
@@ -44,9 +40,7 @@ Pytz é uma biblioteca Python que traz o banco de dados Olson tz para o Python, 
 Instalação
 * Instale pytz com:
 
-* bash
-* Copiar código
-* pip install pytz
+>  pip install pytz
 
 # 5. Módulo JSON
 
